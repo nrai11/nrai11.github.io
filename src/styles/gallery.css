@@ -3,6 +3,76 @@
   padding-bottom: 64px;
 }
 
+/* Interactive travel map section */
+.travel-map-section {
+  padding-bottom: 56px;
+}
+
+/* Styling for travel map section title */
+.travel-map-section h2 {
+  margin-bottom: 8px;
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 500;
+}
+
+/* Styling for travel map section description */
+.travel-map-section > p {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Styling for travel map container */
+.travel-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  border-radius: 14px;
+}
+
+/* Styling for travel map ocean areas */
+.travel-map-ocean {
+  fill: var(--soft-blue);
+}
+
+/* Make world map semi transparent and non-interactive */
+.travel-map-world {
+  opacity: .24;
+  pointer-events: none;
+}
+
+/* Use pointer cursor when on travel map markers */
+.travel-map-marker {
+  cursor: pointer;
+  outline: none;
+}
+
+/* Styling for travel map marker */
+.travel-map-marker-ring {
+  fill: var(--paper);
+  stroke: var(--green);
+  stroke-width: 3;
+  transition: r .15s ease, fill .15s ease;
+}
+
+/* Styling for travel map marker labels */
+.travel-map-marker-label {
+  fill: var(--ink);
+  font-family: var(--sans);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Styling for travel map marker hover, focus, and selected states */
+.travel-map-marker:hover .travel-map-marker-ring,
+.travel-map-marker:focus-visible .travel-map-marker-ring,
+.travel-map-marker.is-selected .travel-map-marker-ring {
+  r: 15px;
+  fill: var(--soft-yellow);
+}
+
 /* Gallery page photo grid styling */
 .photo-grid {
   display: grid;
@@ -112,6 +182,11 @@
 @media (max-width: 560px) {
   .photo-grid {
     grid-template-columns: 1fr;
+  }
+
+  .travel-map-marker-label {
+    font-size: 24px;
+    stroke-width: 6px;
   }
 
   .photo-button img {

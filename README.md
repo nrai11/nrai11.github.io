@@ -1,6 +1,6 @@
 # Neha Rai CS601 Project
 
-A personal portfolio built with React and Vite, with a biography, interests, projects, a resume, a photo gallery, and contact form.
+This project implements a personal portfolio for me. It is built with React and Vite, and contains a biography, interests, projects, a resume, a photo gallery, and contact form with validation.
 The gallery page has interactive photos which can be clicked to open a dialog to view each image.
 The contact form page allows the user to enter a message which then opens the user's email application. 
 
@@ -44,6 +44,12 @@ The GitHub Actions workflow in `.github/workflows/deploy.yml` builds and deploys
 The site uses CSS Grid for layouts that need rows and columns, such as the home-page cards, interest cards, project cards, photo gallery, and the resume and contact page layouts. These grids also use media queries to reduce the number of columns on smaller screens as responsive styling.
 
 Flexbox is used to align items in one direction for the header navigation, footer, project-card details, and form controls. Some card contents use column flex layouts to stack their content. 
+
+## Extra credit: SVG
+
+The Gallery page uses inline SVG to create an interactive travel map. The map uses a `<rect>` for the background and loads the world outline from `public/images/world.svg` as an SVG `<image>`. Each destination is drawn over the map as a `<circle>` marker with a `<text>` label. The SVG `viewBox` scales the map and markers together for different screen sizes.
+
+Each marker acts as a button and selecting one opens the destination's photo in a dialog.
 
 ## Validation
 
