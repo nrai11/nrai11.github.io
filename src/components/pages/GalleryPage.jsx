@@ -104,8 +104,6 @@ function GalleryPage() {
         <h2 id="travel-map-heading">Explore the map</h2>
         <p>Select a marker to view a photo.</p>
         <svg className="travel-map" viewBox="0 0 1010 665" role="group" aria-labelledby="travel-map-title travel-map-description">
-          <title id="travel-map-title">Travel photo locations</title>
-          <desc id="travel-map-description">A world map with selectable markers for eight travel destinations.</desc>
           <rect className="travel-map-ocean" width="1010" height="665" rx="14" />
           <image
             className="travel-map-world"
