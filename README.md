@@ -1,6 +1,8 @@
 # Neha Rai CS601 Project
 
 A personal portfolio built with React and Vite, with a biography, interests, projects, a resume, a photo gallery, and contact form.
+The gallery page has interactive photos which can be clicked to open a dialog to view each image.
+The contact form page allows the user to enter a message which then opens the user's email application. 
 
 ## Install and run
 
