@@ -45,6 +45,29 @@
   gap: 20px;
 }
 
+/* Styling for error summary */
+.form-error-summary {
+  padding: 14px 18px;
+  border: 1px solid var(--error);
+  background: var(--soft-coral);
+}
+
+/* Styling for error summary text */
+.form-error-summary p {
+  margin-bottom: 8px;
+}
+
+/* Styling for error summary list */
+.form-error-summary ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+/* Styling for invalid form fields */
+.contact-form [aria-invalid="true"] {
+  border-color: var(--error);
+}
+
 /* Contact form row styling */
 .form-row {
   display: grid;

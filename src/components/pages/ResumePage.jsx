@@ -10,7 +10,7 @@ import Layout from '../Layout.jsx';
       </section>
       <section className="resume-section section-pad"><div className="wrap resume-layout">
         <aside className="resume-sidebar">
-          <div className="resume-contact"><h2>Contact</h2><a href="mailto:neharai@bu.edu">neharai@bu.edu</a><span>Boston, Massachusetts</span></div>
+          <div className="resume-contact"><h2>Contact</h2><a href="mailto:nrai@bu.edu">nrai@bu.edu</a><span>Boston, Massachusetts</span></div>
           <div className="resume-skills"><h2>Skills &amp; Tools</h2><ul><li>C++</li><li>MATLAB</li><li>JavaScript</li><li>Software Testing</li></ul></div>
           <div className="resume-education"><h2>Education</h2><h3>B.S. in Computer Engineering</h3><h4>Minor in Biomedical Engineering</h4><p>Boston University<br />2017 — 2021</p><p>Magna cum laude</p></div>
         </aside>
