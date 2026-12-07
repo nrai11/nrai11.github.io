@@ -1,0 +1,54 @@
+/* About page overview section styling */
+.overview-section {
+  background: var(--cream);
+}
+
+/* Overview grid styling */
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+/* Card styling */
+.overview-card {
+  min-height: 208px;
+  padding: 26px 26px 24px;
+  border: 1px solid var(--line);
+}
+
+/* Card number styling */
+.overview-number {
+  color: var(--green);
+  font-family: var(--serif);
+  font-size: 13px;
+}
+
+/* Card heading styling */
+.overview-card h3 {
+  margin: 23px 0 9px;
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 500;
+}
+
+/* Card paragraph styling */
+.overview-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Responsive styling for smaller screens */
+@media (max-width: 760px) {
+  .overview-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .overview-grid {
+    grid-template-columns: 1fr;
+  }
+}

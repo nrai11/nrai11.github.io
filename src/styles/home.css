@@ -1,0 +1,81 @@
+/* Styling for intro section on home page */
+.section-heading {
+  margin-bottom: 43px;
+}
+
+/* Styling for intro section heading on home page */
+.section-heading h2 {
+  margin: 0;
+  font-size: clamp(32px, 4vw, 43px);
+  line-height: 1.25;
+}
+
+/* Styling for cards section on home page */
+.home-path-section {
+  background: var(--cream);
+}
+
+/* Styling for cards section grid on home page */
+.home-path-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+/* Styling for each card */
+.home-path-card {
+  display: flex;
+  min-height: 190px;
+  flex-direction: column;
+  padding: 21px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  text-decoration: none;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+/* Styling for card hover effect */
+.home-path-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(38, 50, 56, .1);
+}
+
+/* Styling for card top line on home page */
+.home-path-topline {
+  display: flex;
+  justify-content: space-between;
+  color: var(--green);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+}
+
+/* Styling for card heading on home page */
+.home-path-card h3 {
+  margin: auto 0 5px;
+  padding-top: 24px;
+  font-family: var(--serif);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+/*  Styling for card description on home page */
+.home-path-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Responsive styling for smaller screens */
+@media (max-width: 900px) {
+  .home-path-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .home-path-grid {
+    grid-template-columns: 1fr;
+  }
+}

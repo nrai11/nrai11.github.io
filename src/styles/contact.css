@@ -1,0 +1,128 @@
+/* Contact page styling */
+.contact-intro {
+  padding-bottom: 65px;
+}
+
+/* Contact section padding and layout styling */
+.contact-layout {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 90px;
+}
+
+/* Contact detail styling */
+.contact-detail {
+  margin-bottom: 25px;
+}
+
+/* Contact detail heading styling */
+.contact-detail > span {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--green);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+/* Contact detail link styling */
+.contact-detail a {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 17px;
+  text-decoration: none;
+}
+
+/* Contact detail link hover effect */
+.contact-detail a:hover {
+  color: var(--green);
+}
+
+/* Contact form styling */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Contact form row styling */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* Contact form label styling */
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Contact form input, select, and textarea styling */
+.contact-form input, .contact-form select, .contact-form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--paper);
+  color: var(--ink);
+  outline: none;
+  font-size: 11px;
+  font-weight: 400;
+}
+
+/* Contact form input and select styling */
+.contact-form input, .contact-form select {
+  height: 47px;
+  padding: 0 13px;
+}
+
+/* Contact form textarea styling */
+.contact-form textarea {
+  min-height: 150px;
+  padding: 12px 13px;
+  resize: vertical;
+}
+
+/* Contact form placeholder styling */
+.contact-form input::placeholder, .contact-form textarea::placeholder {
+  color: var(--muted);
+}
+
+/* Contact form submit button styling */
+.form-submit {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Contact form status message styling */
+.form-status {
+  min-height: 18px;
+  margin: 0;
+  color: var(--green);
+  font-size: 10px;
+}
+
+/* Responsive styling for smaller screens */
+@media (max-width: 900px) {
+  .contact-layout {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 700px) {
+  .contact-layout {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 520px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,204 @@
+/* Styling for resume page */
+.resume-intro {
+  padding-bottom: 66px;
+}
+
+/* Styling for resume page heading text*/
+.resume-intro h1 {
+  margin-bottom: 19px;
+}
+
+/* Styling for resume page layout */
+.resume-layout {
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 85px;
+}
+
+/* Styling for resume sidebar */
+.resume-sidebar {
+  padding-right: 28px;
+  border-right: 1px solid var(--line);
+}
+
+/* Styling for divs inside resume sidebar */
+.resume-sidebar > div {
+  margin-bottom: 37px;
+}
+
+/* Styling for headings inside resume sidebar */
+.resume-sidebar h2 {
+  margin-bottom: 14px;
+  color: var(--green);
+  font-family: var(--sans);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+/* Styling for resume contact information */
+.resume-contact a, .resume-contact span {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 12px;
+}
+
+/* Styling for resume contact links */
+.resume-contact a {
+  text-decoration-color: var(--green);
+  text-underline-offset: 3px;
+}
+
+/* Styling for resume contact text and education text */
+.resume-contact span, .resume-education p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Styling for resume skills list */
+.resume-skills ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Styling for individual resume skills list items */
+.resume-skills li {
+  padding-block: 7px;
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Styling for resume education heading */
+.resume-education h3 {
+  margin: 0 0 7px;
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Styling for resume education paragraph */
+.resume-education p {
+  margin: 0;
+  line-height: 1.8;
+}
+
+/* Styling for resume main content */
+.resume-main {
+  max-width: 690px;
+}
+
+/* Styling for resume blocks */
+.resume-block {
+  margin-bottom: 48px;
+}
+
+/* Styling for resume block headings */
+.resume-block > h2 {
+  margin-bottom: 27px;
+  font-size: 30px;
+}
+
+/* Styling for individual resume items */
+.resume-item {
+  margin-bottom: 32px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Styling for resume item date and location */
+.resume-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 7px;
+  color: var(--green);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .11em;
+}
+
+/* Styling for resume item heading */
+.resume-item h3 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+/* Styling for resume item organization */
+.resume-org {
+  margin: 3px 0 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* Styling for resume item list */
+.resume-item ul {
+  margin: 0;
+  padding-left: 17px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+/* Styling for individual resume item list items */
+.resume-item li {
+  padding-left: 3px;
+  margin-bottom: 4px;
+}
+
+/* Styling for resume education heading */
+.resume-education h4 {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* Responsive styling for smaller screens */
+@media (max-width: 900px) {
+  .resume-layout {
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (max-width: 700px) {
+  .resume-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .resume-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 32px;
+    padding: 0 0 24px;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .resume-sidebar > div {
+    margin-bottom: 0;
+  }
+
+  .resume-main {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .resume-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .resume-meta {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 2px;
+  }
+}

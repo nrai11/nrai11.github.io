@@ -1,0 +1,120 @@
+/* Gallery page padding */
+.gallery-intro {
+  padding-bottom: 64px;
+}
+
+/* Gallery page photo grid styling */
+.photo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-auto-flow: dense;
+  align-items: start;
+  gap: 36px 22px;
+}
+
+/* Gallery page photo card styling */
+.photo-card {
+  margin: 0;
+}
+
+/* Photo container as button styling */
+.photo-button {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  background: var(--cream);
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Fit img into container */
+.photo-button img {
+  width: 100%;
+  height: 258px;
+  object-fit: cover;
+  transition: transform .45s ease;
+}
+
+/* Zoom effect on hover */
+.photo-button:hover img {
+  transform: scale(1.035);
+}
+
+/* Styling for caption section */
+.photo-card figcaption {
+  display: grid;
+  gap: 1px;
+  padding-top: 11px;
+}
+
+/* Styling for photo caption title */
+.photo-card figcaption strong {
+  font-family: var(--serif);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Styling for photo caption description */
+.photo-card figcaption small {
+  color: var(--muted);
+  font-size: 9px;
+}
+
+/* Styling for enlarged photo dialog */
+.photo-viewer {
+  width: min(900px, calc(100vw - 32px));
+  max-width: none;
+  max-height: 90vh;
+  padding: 18px;
+  border: 0;
+  background: var(--paper);
+}
+
+/* Styling for enlarged photo image */
+.photo-viewer img {
+  width: 100%;
+  max-height: calc(90vh - 90px);
+  object-fit: contain;
+}
+
+/* Styling for enlarged photo caption */
+.photo-viewer p {
+  margin: 12px 35px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* Styling for close button in enlarged photo dialog */
+.photo-viewer-close {
+  position: absolute;
+  top: 8px;
+  right: 11px;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 25px;
+  cursor: pointer;
+}
+
+/* Responsive styling for smaller screens */
+@media (max-width: 900px) {
+  .photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 560px) {
+  .photo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .photo-button img {
+    height: clamp(180px, 65vw, 258px);
+  }
+}
