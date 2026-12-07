@@ -22,6 +22,10 @@ npm run preview
 
 The build pre-renders HTML for all seven routes under `dist/` so that page content and navigation are available without JavaScript.
 
+## Deploy to GitHub Pages
+
+The GitHub Actions workflow in `.github/workflows/deploy.yml` builds and deploys the site from the default branch. The workflow publishes the generated `dist/` directory instead of the source `index.html`.
+
 ## Code structure
 
 - `src/main.jsx` loads stylesheets and mounts the app in development

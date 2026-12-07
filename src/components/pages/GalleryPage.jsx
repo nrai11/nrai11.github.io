@@ -3,20 +3,20 @@ import Layout from '../Layout.jsx';
 
 // Photo info with title, caption, and image source
 const photos = [
-  ["Fagaras, Romania · Summer", "A view along the Transfagarasan Highway", "/images/romania.jpeg", "Forested mountains surrounding a deep valley."],
-  ["New York City, USA · Autumn", "In New York City for my cousin’s wedding", "/images/nyc.jpeg", "New York City’s skyline, with the Empire State Building rising above nearby buildings."],
-  ["Tokyo, Japan · Spring", "Visiting Japan with my parents", "/images/japan.jpeg", "Tokyo Skytree beside an elevated train and canal."],
-  ["Dunedin, New Zealand · Summer", "Spending Thanksgiving in New Zealand", "/images/nz.jpeg", "Coastal cliffs and blue water seen from a grassy overlook."],
-  ["Banff, Canada · Summer", "Hiking in the Rockies", "/images/banff.jpeg", "A person standing at a railing overlooking a mountain valley in Banff."],
-  ["Lisbon, Portugal · Spring", "Climbing Lisbon’s hills", "/images/portugal.jpeg", "Lisbon’s buildings seen from a tree-lined hillside."],
-  ["Athens, Greece · Spring", "Exploring the Acropolis", "/images/greece.jpeg", "Athens below the hilltop of the Acropolis."],
-  ["Bavaria, Germany · Summer", "Visiting Neuschwanstein Castle", "/images/germany.jpeg", "Neuschwanstein Castle on a hill above a green valley."],
+  ["Fagaras, Romania · Summer", "A view along the Transfagarasan Highway", "images/romania.jpeg", "Forested mountains surrounding a deep valley."],
+  ["New York City, USA · Autumn", "In New York City for my cousin’s wedding", "images/nyc.jpeg", "New York City’s skyline, with the Empire State Building rising above nearby buildings."],
+  ["Tokyo, Japan · Spring", "Visiting Japan with my parents", "images/japan.jpeg", "Tokyo Skytree beside an elevated train and canal."],
+  ["Dunedin, New Zealand · Summer", "Spending Thanksgiving in New Zealand", "images/nz.jpeg", "Coastal cliffs and blue water seen from a grassy overlook."],
+  ["Banff, Canada · Summer", "Hiking in the Rockies", "images/banff.jpeg", "A person standing at a railing overlooking a mountain valley in Banff."],
+  ["Lisbon, Portugal · Spring", "Climbing Lisbon’s hills", "images/portugal.jpeg", "Lisbon’s buildings seen from a tree-lined hillside."],
+  ["Athens, Greece · Spring", "Exploring the Acropolis", "images/greece.jpeg", "Athens below the hilltop of the Acropolis."],
+  ["Bavaria, Germany · Summer", "Visiting Neuschwanstein Castle", "images/germany.jpeg", "Neuschwanstein Castle on a hill above a green valley."],
 ].map(([caption, location, image, alt]) => ({
   caption,
   location,
   alt,
   className: "photo-card",
-  src: image
+  src: `${import.meta.env.BASE_URL}${image}`
 }));
 
 // Component for gallery page with grid of photos which can be viewed in a dialog

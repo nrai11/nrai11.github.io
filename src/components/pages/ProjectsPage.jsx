@@ -22,7 +22,7 @@ function ProjectsPage() {
               {projects.map(([index, image, color, name, description, tags, githubLink]) => (
                 <a className={`project-card ${color}`} href={githubLink} target="_blank" rel="noopener noreferrer" aria-label={`View ${name} on GitHub`} key={name}>
                   <div className="project-topline"><span>{index}</span><span aria-hidden="true">↗</span></div>
-                  <img className="project-art" src={`/images/${image}`} alt="" aria-hidden="true" />
+                  <img className="project-art" src={`${import.meta.env.BASE_URL}images/${image}`} alt="" aria-hidden="true" />
                   <h3>{name}</h3><p>{description}</p>
                   <ul className="project-tags" aria-label="Technologies">{tags.map((tag) => <li key={tag}>{tag}</li>)}</ul>
                 </a>

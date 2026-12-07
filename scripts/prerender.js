@@ -16,6 +16,7 @@ const vite = await createServer({
   server: { middlewareMode: true },
   logLevel: 'error'
 });
+const base = vite.config.base;
 
 try {
   const { default: App } = await vite.ssrLoadModule('/src/App.jsx');
@@ -29,10 +30,11 @@ try {
   }
 
   for (const route of pageRoutes) {
+    const location = `${base.replace(/\/$/, '')}${route.path}` || '/';
     const appMarkup = renderToString(
       React.createElement(
         StaticRouter,
-        { location: route.path },
+        { basename: base, location },
         React.createElement(App)
       )
     );

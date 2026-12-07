@@ -10,7 +10,7 @@ function AboutPage() {
           <p className="intro-text">Hi, I’m Neha, and I’m a student in BU MET’s Master of Science in Software Development program.</p>
           <p className="intro-text">I’m usually based in Boston, Massachusetts, but I’m currently working from Auckland, New Zealand.</p>
         </div>
-        <div className="intro-portrait"><div className="portrait-frame"><img src="/images/About.jpeg" alt="Neha Rai" /></div></div>
+        <div className="intro-portrait"><div className="portrait-frame"><img src={`${import.meta.env.BASE_URL}images/About.jpeg`} alt="Neha Rai" /></div></div>
       </section>
       <section className="overview-section section-pad">
         <div className="wrap">

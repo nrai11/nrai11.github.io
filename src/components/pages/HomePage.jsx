@@ -21,7 +21,7 @@ function HomePage() {
           <p className="intro-text">I’m a software engineer in test and a graduate student in Boston University’s Master of Science in Software Development program.</p>
         </div>
         <div className="intro-portrait">
-          <div className="portrait-frame"><img src="/images/ProfilePic.png" alt="Profile picture of Neha Rai" /></div>
+          <div className="portrait-frame"><img src={`${import.meta.env.BASE_URL}images/ProfilePic.png`} alt="Profile picture of Neha Rai" /></div>
         </div>
       </section>
       <section className="home-path-section section-pad">
