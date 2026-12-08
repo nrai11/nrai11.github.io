@@ -69,7 +69,6 @@
 .travel-map-marker:hover .travel-map-marker-ring,
 .travel-map-marker:focus-visible .travel-map-marker-ring,
 .travel-map-marker.is-selected .travel-map-marker-ring {
-  r: 15px;
   fill: var(--soft-yellow);
 }
 
